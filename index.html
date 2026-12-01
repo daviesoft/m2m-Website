@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>M² Construction (North West) Ltd | Joinery and Building Contractors</title>
+  <meta name="description" content="M² Construction (North West) Ltd – joinery and building contractors. Call Marc on 07740 362 736 or Mark on 07775 514 505 for a free quote.">
+  <link rel="icon" href="images/icon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/logo-header.svg" alt="M² LTD – Joinery and Building Contractors"></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav">
+      <a href="#services">Services</a>
+      <a href="gallery.html">Our Work</a>
+      <a href="#about">About</a>
+      <a class="btn" href="#contact">Get a quote</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">M² Construction (North West) Ltd</p>
+        <h1>Joinery and building work, done properly.</h1>
+        <!-- EDIT: one or two sentences in your own words about who you are and the area you cover. -->
+        <p class="lead">From first fix to the finishing touches, Marc and Mark handle joinery and building projects across the North West.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#contact">Get a free quote</a>
+          <a class="btn btn-outline" href="gallery.html">See our work</a>
+        </div>
+      </div>
+      <div class="hero-logo">
+        <img src="images/logo.svg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>What we do</h2>
+        <p>EDIT: swap these for the jobs you actually want more of.</p>
+      </div>
+      <div class="services">
+        <div class="card">
+          <svg class="roof" viewBox="0 0 40 22"><polyline points="2,20 20,3 38,20" fill="none" stroke="#5cd62c" stroke-width="3"/></svg>
+          <h3>Extensions</h3>
+          <p>Single and double-storey extensions, from groundwork to roof.</p>
+        </div>
+        <div class="card">
+          <svg class="roof" viewBox="0 0 40 22"><polyline points="2,20 20,3 38,20" fill="none" stroke="#5cd62c" stroke-width="3"/></svg>
+          <h3>Joinery</h3>
+          <p>Kitchens, staircases, doors, skirting and bespoke fitted work.</p>
+        </div>
+        <div class="card">
+          <svg class="roof" viewBox="0 0 40 22"><polyline points="2,20 20,3 38,20" fill="none" stroke="#5cd62c" stroke-width="3"/></svg>
+          <h3>Renovations</h3>
+          <p>Knock-throughs, refurbishments and loft conversions.</p>
+        </div>
+        <div class="card">
+          <svg class="roof" viewBox="0 0 40 22"><polyline points="2,20 20,3 38,20" fill="none" stroke="#5cd62c" stroke-width="3"/></svg>
+          <h3>Outdoor</h3>
+          <p>Decking, fencing, garden rooms and outbuildings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Recent work</h2>
+        <p>A few of our latest projects.</p>
+      </div>
+      <div class="gallery" data-gallery data-limit="6"></div>
+      <p class="more"><a class="btn btn-outline" href="gallery.html">View the full gallery</a></p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <div class="section-head">
+          <h2>About us</h2>
+        </div>
+        <!-- EDIT: replace with your own story – how long you've been going, what you're proud of. -->
+        <p>M² Construction (North West) Ltd is run by Marc and Mark. You deal with us directly from the first visit to the final clean-up.</p>
+        <ul class="ticks">
+          <li>Free, no-obligation quotes</li>
+          <li>Clear pricing and timescales</li>
+          <li>Tidy sites, respectful of your home</li>
+          <!-- EDIT: add insurance, accreditations or guarantees here if you have them. -->
+        </ul>
+      </div>
+      <div class="hero-logo">
+        <!-- EDIT: replace with a photo of the team or the van. -->
+        <img src="images/gallery/extension.svg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt">
+    <div class="wrap contact">
+      <div>
+        <div class="section-head">
+          <h2>Get a quote</h2>
+          <p>Call, email or send us a few details and we'll get back to you.</p>
+        </div>
+        <ul class="contact-list">
+          <li><span class="label">Marc</span><a href="tel:+447740362736">07740 362 736</a></li>
+          <li><span class="label">Mark</span><a href="tel:+447775514505">07775 514 505</a></li>
+          <li><span class="label">Email</span><a href="mailto:m2construction.nw@yahoo.com" style="font-size:18px">m2construction.nw@yahoo.com</a></li>
+        </ul>
+      </div>
+      <!-- Sent by contact.php on your server. See README "Contact form email". -->
+      <form name="quote" method="POST" action="contact.php">
+        <p class="hidden"><label>Leave this empty <input name="company"></label></p>
+        <label>Name <input name="name" required autocomplete="name"></label>
+        <label>Phone <input name="phone" type="tel" required autocomplete="tel"></label>
+        <label>Email <input name="email" type="email" autocomplete="email"></label>
+        <label>Type of job
+          <select name="job">
+            <option>Extension</option><option>Joinery</option><option>Renovation</option>
+            <option>Outdoor</option><option>Something else</option>
+          </select>
+        </label>
+        <label>Tell us about the job <textarea name="message" rows="5"></textarea></label>
+        <button class="btn" type="submit">Send enquiry</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span id="year"></span> M² Construction (North West) Ltd</span>
+    <!-- EDIT: add your company number and registered office if you want them shown. -->
+    <span>Joinery and Building Contractors</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

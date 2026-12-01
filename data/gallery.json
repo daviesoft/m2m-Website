@@ -1,0 +1,10 @@
+{
+  "projects": [
+    { "image": "images/gallery/kitchen-fit.svg", "title": "Kitchen fit", "category": "Joinery", "location": "", "description": "Placeholder – replace with a real project." },
+    { "image": "images/gallery/extension.svg", "title": "Single-storey extension", "category": "Building", "location": "", "description": "Placeholder – replace with a real project." },
+    { "image": "images/gallery/staircase.svg", "title": "Bespoke staircase", "category": "Joinery", "location": "", "description": "Placeholder – replace with a real project." },
+    { "image": "images/gallery/loft.svg", "title": "Loft conversion", "category": "Building", "location": "", "description": "Placeholder – replace with a real project." },
+    { "image": "images/gallery/doors.svg", "title": "Internal doors & frames", "category": "Joinery", "location": "", "description": "Placeholder – replace with a real project." },
+    { "image": "images/gallery/decking.svg", "title": "Garden decking", "category": "Outdoor", "location": "", "description": "Placeholder – replace with a real project." }
+  ]
+}
